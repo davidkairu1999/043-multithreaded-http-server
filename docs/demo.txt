@@ -1,0 +1,7 @@
+HTTP_BIN=/Users/davidnkairu/Developer/Project100/043-multithreaded-http-server/build/http-server python3 tests/demo.py
+Owned server: 127.0.0.1:54147
+GET /health -> 200; Content-Length=3; body='ok\n'
+GET /data -> 200; Content-Length=32; body='{"project":43,"sample":[2,3,5]}\n'
+HEAD /data -> 200; Content-Length=32; body=''
+GET /absent -> 404; Content-Length=10; body='not found\n'
+graceful shutdown: 0
